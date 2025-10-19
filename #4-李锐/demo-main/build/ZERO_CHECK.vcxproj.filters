@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\jotong\4\demo-main\build\CMakeFiles\98aa2d794eb02942c7518552dcd20543\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{88C55D60-8844-3213-B1A7-07118FEF89F9}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

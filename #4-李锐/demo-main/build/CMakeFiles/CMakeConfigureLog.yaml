@@ -1,0 +1,1011 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.26100 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/"
+    found: "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.9\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.9\\libnvvp"
+        - "C:\\Program Files\\Microsoft\\jdk-21.0.8.9-hotspot\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files (x86)\\Incredibuild"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\TortoiseGit\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2025.2.0\\"
+        - "C:\\Users\\18813\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\18813\\.dotnet\\tools"
+        - "C:\\mingw64\\bin"
+        - "C:\\Users\\18813\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "D:\\anaconda"
+        - "D:\\anaconda\\Scripts"
+        - "D:\\anaconda\\Library\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.9\\extras\\CUPTI\\lib64"
+        - "C:\\w64devkit\\bin"
+        - "C:\\Users\\18813\\AppData\\Roaming\\Python\\Python313\\Scripts"
+        - "c:\\Users\\18813\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommandc:\\Users\\18813\\.vscode\\extensions\\ms-python.debugpy-2025.14.1-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      閫傜敤浜?.NET Framework MSBuild 鐗堟湰 17.14.14+a129329f1
+      鐢熸垚鍚姩鏃堕棿涓?2025/10/19 14:39:43銆?
+      
+      鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\jotong\\4\\demo-main\\build\\CMakeFiles\\4.1.0\\CompilerIdC\\CompilerIdC.vcxproj鈥?榛樿鐩爣)銆?
+      PrepareForBuild:
+        姝ｅ湪鍒涘缓鐩綍鈥淒ebug\\鈥濄€?
+        宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+        姝ｅ湪鍒涘缓鐩綍鈥淒ebug\\CompilerIdC.tlog\\鈥濄€?
+      InitializeBuildStatus:
+        姝ｅ湪鍒涘缓鈥淒ebug\\CompilerIdC.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+        姝ｅ湪瀵光€淒ebug\\CompilerIdC.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+      ClCompile:
+        D:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        D:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> D:\\jotong\\4\\demo-main\\build\\CMakeFiles\\4.1.0\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=D:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        姝ｅ湪鍒犻櫎鏂囦欢鈥淒ebug\\CompilerIdC.tlog\\unsuccessfulbuild鈥濄€?
+        姝ｅ湪瀵光€淒ebug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+      宸插畬鎴愮敓鎴愰」鐩€淒:\\jotong\\4\\demo-main\\build\\CMakeFiles\\4.1.0\\CompilerIdC\\CompilerIdC.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+      
+      宸叉垚鍔熺敓鎴愩€?
+          0 涓鍛?
+          0 涓敊璇?
+      
+      宸茬敤鏃堕棿 00:00:00.87
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        D:/jotong/4/demo-main/build/CMakeFiles/4.1.0/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "D:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp/"
+      - "C:/Program Files/Microsoft/jdk-21.0.8.9-hotspot/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files (x86)/Incredibuild/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/TortoiseGit/bin/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.2.0/"
+      - "C:/Users/18813/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/18813/.dotnet/tools/"
+      - "C:/mingw64/bin/"
+      - "C:/Users/18813/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "D:/anaconda/"
+      - "D:/anaconda/Scripts/"
+      - "D:/anaconda/Library/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/extras/CUPTI/lib64/"
+      - "C:/w64devkit/bin/"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/Scripts/"
+      - "C:/Users/18813/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommandc:/Users/18813/.vscode/extensions/ms-python.debugpy-2025.14.1-win32-x64/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "D:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.com"
+    found: "D:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.9\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.9\\libnvvp"
+        - "C:\\Program Files\\Microsoft\\jdk-21.0.8.9-hotspot\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files (x86)\\Incredibuild"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\TortoiseGit\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2025.2.0\\"
+        - "C:\\Users\\18813\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\18813\\.dotnet\\tools"
+        - "C:\\mingw64\\bin"
+        - "C:\\Users\\18813\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "D:\\anaconda"
+        - "D:\\anaconda\\Scripts"
+        - "D:\\anaconda\\Library\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.9\\extras\\CUPTI\\lib64"
+        - "C:\\w64devkit\\bin"
+        - "C:\\Users\\18813\\AppData\\Roaming\\Python\\Python313\\Scripts"
+        - "c:\\Users\\18813\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommandc:\\Users\\18813\\.vscode\\extensions\\ms-python.debugpy-2025.14.1-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "D:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp/"
+      - "C:/Program Files/Microsoft/jdk-21.0.8.9-hotspot/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files (x86)/Incredibuild/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/TortoiseGit/bin/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.2.0/"
+      - "C:/Users/18813/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/18813/.dotnet/tools/"
+      - "C:/mingw64/bin/"
+      - "C:/Users/18813/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "D:/anaconda/"
+      - "D:/anaconda/Scripts/"
+      - "D:/anaconda/Library/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/extras/CUPTI/lib64/"
+      - "C:/w64devkit/bin/"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/Scripts/"
+      - "C:/Users/18813/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommandc:/Users/18813/.vscode/extensions/ms-python.debugpy-2025.14.1-win32-x64/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "D:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.com"
+      - "D:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.exe"
+      - "D:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin/lld-link.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin/lld-link.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin/lld-link"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp/lld-link.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp/lld-link.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp/lld-link"
+      - "C:/Program Files/Microsoft/jdk-21.0.8.9-hotspot/bin/lld-link.com"
+      - "C:/Program Files/Microsoft/jdk-21.0.8.9-hotspot/bin/lld-link.exe"
+      - "C:/Program Files/Microsoft/jdk-21.0.8.9-hotspot/bin/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link"
+      - "C:/Program Files (x86)/Incredibuild/lld-link.com"
+      - "C:/Program Files (x86)/Incredibuild/lld-link.exe"
+      - "C:/Program Files (x86)/Incredibuild/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/TortoiseGit/bin/lld-link.com"
+      - "C:/Program Files/TortoiseGit/bin/lld-link.exe"
+      - "C:/Program Files/TortoiseGit/bin/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.2.0/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.2.0/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.2.0/lld-link"
+      - "C:/Users/18813/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/18813/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/18813/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/18813/.dotnet/tools/lld-link.com"
+      - "C:/Users/18813/.dotnet/tools/lld-link.exe"
+      - "C:/Users/18813/.dotnet/tools/lld-link"
+      - "C:/mingw64/bin/lld-link.com"
+      - "C:/mingw64/bin/lld-link.exe"
+      - "C:/mingw64/bin/lld-link"
+      - "C:/Users/18813/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/18813/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/18813/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "D:/anaconda/lld-link.com"
+      - "D:/anaconda/lld-link.exe"
+      - "D:/anaconda/lld-link"
+      - "D:/anaconda/Scripts/lld-link.com"
+      - "D:/anaconda/Scripts/lld-link.exe"
+      - "D:/anaconda/Scripts/lld-link"
+      - "D:/anaconda/Library/bin/lld-link.com"
+      - "D:/anaconda/Library/bin/lld-link.exe"
+      - "D:/anaconda/Library/bin/lld-link"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/extras/CUPTI/lib64/lld-link.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/extras/CUPTI/lib64/lld-link.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/extras/CUPTI/lib64/lld-link"
+      - "C:/w64devkit/bin/lld-link.com"
+      - "C:/w64devkit/bin/lld-link.exe"
+      - "C:/w64devkit/bin/lld-link"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/Scripts/lld-link.com"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/Scripts/lld-link.exe"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/Scripts/lld-link"
+      - "C:/Users/18813/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommandc:/Users/18813/.vscode/extensions/ms-python.debugpy-2025.14.1-win32-x64/bundled/scripts/noConfigScripts/lld-link.com"
+      - "C:/Users/18813/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommandc:/Users/18813/.vscode/extensions/ms-python.debugpy-2025.14.1-win32-x64/bundled/scripts/noConfigScripts/lld-link.exe"
+      - "C:/Users/18813/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommandc:/Users/18813/.vscode/extensions/ms-python.debugpy-2025.14.1-win32-x64/bundled/scripts/noConfigScripts/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.9\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.9\\libnvvp"
+        - "C:\\Program Files\\Microsoft\\jdk-21.0.8.9-hotspot\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files (x86)\\Incredibuild"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\TortoiseGit\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2025.2.0\\"
+        - "C:\\Users\\18813\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\18813\\.dotnet\\tools"
+        - "C:\\mingw64\\bin"
+        - "C:\\Users\\18813\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "D:\\anaconda"
+        - "D:\\anaconda\\Scripts"
+        - "D:\\anaconda\\Library\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.9\\extras\\CUPTI\\lib64"
+        - "C:\\w64devkit\\bin"
+        - "C:\\Users\\18813\\AppData\\Roaming\\Python\\Python313\\Scripts"
+        - "c:\\Users\\18813\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommandc:\\Users\\18813\\.vscode\\extensions\\ms-python.debugpy-2025.14.1-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "D:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp/"
+      - "C:/Program Files/Microsoft/jdk-21.0.8.9-hotspot/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files (x86)/Incredibuild/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/TortoiseGit/bin/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.2.0/"
+      - "C:/Users/18813/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/18813/.dotnet/tools/"
+      - "C:/mingw64/bin/"
+      - "C:/Users/18813/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "D:/anaconda/"
+      - "D:/anaconda/Scripts/"
+      - "D:/anaconda/Library/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/extras/CUPTI/lib64/"
+      - "C:/w64devkit/bin/"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/Scripts/"
+      - "C:/Users/18813/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommandc:/Users/18813/.vscode/extensions/ms-python.debugpy-2025.14.1-win32-x64/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "D:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.com"
+    found: "D:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.9\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.9\\libnvvp"
+        - "C:\\Program Files\\Microsoft\\jdk-21.0.8.9-hotspot\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files (x86)\\Incredibuild"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\TortoiseGit\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2025.2.0\\"
+        - "C:\\Users\\18813\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\18813\\.dotnet\\tools"
+        - "C:\\mingw64\\bin"
+        - "C:\\Users\\18813\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "D:\\anaconda"
+        - "D:\\anaconda\\Scripts"
+        - "D:\\anaconda\\Library\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.9\\extras\\CUPTI\\lib64"
+        - "C:\\w64devkit\\bin"
+        - "C:\\Users\\18813\\AppData\\Roaming\\Python\\Python313\\Scripts"
+        - "c:\\Users\\18813\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommandc:\\Users\\18813\\.vscode\\extensions\\ms-python.debugpy-2025.14.1-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mt"
+    candidate_directories:
+      - "D:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp/"
+      - "C:/Program Files/Microsoft/jdk-21.0.8.9-hotspot/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files (x86)/Incredibuild/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/TortoiseGit/bin/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.2.0/"
+      - "C:/Users/18813/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/18813/.dotnet/tools/"
+      - "C:/mingw64/bin/"
+      - "C:/Users/18813/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "D:/anaconda/"
+      - "D:/anaconda/Scripts/"
+      - "D:/anaconda/Library/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/extras/CUPTI/lib64/"
+      - "C:/w64devkit/bin/"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/Scripts/"
+      - "C:/Users/18813/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommandc:/Users/18813/.vscode/extensions/ms-python.debugpy-2025.14.1-win32-x64/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "D:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt.com"
+      - "D:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt.exe"
+      - "D:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin/mt.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin/mt.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin/mt"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp/mt.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp/mt.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp/mt"
+      - "C:/Program Files/Microsoft/jdk-21.0.8.9-hotspot/bin/mt.com"
+      - "C:/Program Files/Microsoft/jdk-21.0.8.9-hotspot/bin/mt.exe"
+      - "C:/Program Files/Microsoft/jdk-21.0.8.9-hotspot/bin/mt"
+      - "C:/Windows/System32/mt.com"
+      - "C:/Windows/System32/mt.exe"
+      - "C:/Windows/System32/mt"
+      - "C:/Windows/mt.com"
+      - "C:/Windows/mt.exe"
+      - "C:/Windows/mt"
+      - "C:/Windows/System32/wbem/mt.com"
+      - "C:/Windows/System32/wbem/mt.exe"
+      - "C:/Windows/System32/wbem/mt"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt"
+      - "C:/Windows/System32/OpenSSH/mt.com"
+      - "C:/Windows/System32/OpenSSH/mt.exe"
+      - "C:/Windows/System32/OpenSSH/mt"
+      - "C:/Program Files/dotnet/mt.com"
+      - "C:/Program Files/dotnet/mt.exe"
+      - "C:/Program Files/dotnet/mt"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/mt.com"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/mt.exe"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/mt"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/mt.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/mt.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/mt"
+      - "C:/Program Files (x86)/Incredibuild/mt.com"
+      - "C:/Program Files (x86)/Incredibuild/mt.exe"
+      - "C:/Program Files (x86)/Incredibuild/mt"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt"
+      - "C:/Program Files/Git/cmd/mt.com"
+      - "C:/Program Files/Git/cmd/mt.exe"
+      - "C:/Program Files/Git/cmd/mt"
+      - "C:/Program Files/TortoiseGit/bin/mt.com"
+      - "C:/Program Files/TortoiseGit/bin/mt.exe"
+      - "C:/Program Files/TortoiseGit/bin/mt"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.2.0/mt.com"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.2.0/mt.exe"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.2.0/mt"
+      - "C:/Users/18813/AppData/Local/Microsoft/WindowsApps/mt.com"
+      - "C:/Users/18813/AppData/Local/Microsoft/WindowsApps/mt.exe"
+      - "C:/Users/18813/AppData/Local/Microsoft/WindowsApps/mt"
+      - "C:/Users/18813/.dotnet/tools/mt.com"
+      - "C:/Users/18813/.dotnet/tools/mt.exe"
+      - "C:/Users/18813/.dotnet/tools/mt"
+      - "C:/mingw64/bin/mt.com"
+      - "C:/mingw64/bin/mt.exe"
+      - "C:/mingw64/bin/mt"
+      - "C:/Users/18813/AppData/Local/Programs/Microsoft VS Code/bin/mt.com"
+      - "C:/Users/18813/AppData/Local/Programs/Microsoft VS Code/bin/mt.exe"
+      - "C:/Users/18813/AppData/Local/Programs/Microsoft VS Code/bin/mt"
+      - "D:/anaconda/mt.com"
+      - "D:/anaconda/mt.exe"
+      - "D:/anaconda/mt"
+      - "D:/anaconda/Scripts/mt.com"
+      - "D:/anaconda/Scripts/mt.exe"
+      - "D:/anaconda/Scripts/mt"
+      - "D:/anaconda/Library/bin/mt.com"
+      - "D:/anaconda/Library/bin/mt.exe"
+      - "D:/anaconda/Library/bin/mt"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/extras/CUPTI/lib64/mt.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/extras/CUPTI/lib64/mt.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/extras/CUPTI/lib64/mt"
+      - "C:/w64devkit/bin/mt.com"
+      - "C:/w64devkit/bin/mt.exe"
+      - "C:/w64devkit/bin/mt"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/Scripts/mt.com"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/Scripts/mt.exe"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/Scripts/mt"
+      - "C:/Users/18813/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommandc:/Users/18813/.vscode/extensions/ms-python.debugpy-2025.14.1-win32-x64/bundled/scripts/noConfigScripts/mt.com"
+      - "C:/Users/18813/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommandc:/Users/18813/.vscode/extensions/ms-python.debugpy-2025.14.1-win32-x64/bundled/scripts/noConfigScripts/mt.exe"
+      - "C:/Users/18813/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommandc:/Users/18813/.vscode/extensions/ms-python.debugpy-2025.14.1-win32-x64/bundled/scripts/noConfigScripts/mt"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.9\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.9\\libnvvp"
+        - "C:\\Program Files\\Microsoft\\jdk-21.0.8.9-hotspot\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files (x86)\\Incredibuild"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\TortoiseGit\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2025.2.0\\"
+        - "C:\\Users\\18813\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\18813\\.dotnet\\tools"
+        - "C:\\mingw64\\bin"
+        - "C:\\Users\\18813\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "D:\\anaconda"
+        - "D:\\anaconda\\Scripts"
+        - "D:\\anaconda\\Library\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.9\\extras\\CUPTI\\lib64"
+        - "C:\\w64devkit\\bin"
+        - "C:\\Users\\18813\\AppData\\Roaming\\Python\\Python313\\Scripts"
+        - "c:\\Users\\18813\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommandc:\\Users\\18813\\.vscode\\extensions\\ms-python.debugpy-2025.14.1-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lib"
+    candidate_directories:
+      - "D:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp/"
+      - "C:/Program Files/Microsoft/jdk-21.0.8.9-hotspot/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files (x86)/Incredibuild/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/TortoiseGit/bin/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.2.0/"
+      - "C:/Users/18813/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/18813/.dotnet/tools/"
+      - "C:/mingw64/bin/"
+      - "C:/Users/18813/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "D:/anaconda/"
+      - "D:/anaconda/Scripts/"
+      - "D:/anaconda/Library/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/extras/CUPTI/lib64/"
+      - "C:/w64devkit/bin/"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/Scripts/"
+      - "C:/Users/18813/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommandc:/Users/18813/.vscode/extensions/ms-python.debugpy-2025.14.1-win32-x64/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "D:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lib.com"
+    found: "D:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.9\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.9\\libnvvp"
+        - "C:\\Program Files\\Microsoft\\jdk-21.0.8.9-hotspot\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files (x86)\\Incredibuild"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\TortoiseGit\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2025.2.0\\"
+        - "C:\\Users\\18813\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\18813\\.dotnet\\tools"
+        - "C:\\mingw64\\bin"
+        - "C:\\Users\\18813\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "D:\\anaconda"
+        - "D:\\anaconda\\Scripts"
+        - "D:\\anaconda\\Library\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.9\\extras\\CUPTI\\lib64"
+        - "C:\\w64devkit\\bin"
+        - "C:\\Users\\18813\\AppData\\Roaming\\Python\\Python313\\Scripts"
+        - "c:\\Users\\18813\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommandc:\\Users\\18813\\.vscode\\extensions\\ms-python.debugpy-2025.14.1-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/Platform/Windows-MSVC.cmake:574 (enable_language)"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/Platform/Windows-MSVC.cmake:547 (__windows_compiler_msvc_enable_rc)"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/Platform/Windows-MSVC-C.cmake:5 (__windows_compiler_msvc)"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeCInformation.cmake:48 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rc"
+    candidate_directories:
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp/"
+      - "C:/Program Files/Microsoft/jdk-21.0.8.9-hotspot/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files (x86)/Incredibuild/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/TortoiseGit/bin/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.2.0/"
+      - "C:/Users/18813/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/18813/.dotnet/tools/"
+      - "C:/mingw64/bin/"
+      - "C:/Users/18813/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "D:/anaconda/"
+      - "D:/anaconda/Scripts/"
+      - "D:/anaconda/Library/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/extras/CUPTI/lib64/"
+      - "C:/w64devkit/bin/"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/Scripts/"
+      - "C:/Users/18813/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommandc:/Users/18813/.vscode/extensions/ms-python.debugpy-2025.14.1-win32-x64/bundled/scripts/noConfigScripts/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/bin/"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/sbin/"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/"
+      - "C:/Program Files (x86)/HelloProject/bin/"
+      - "C:/Program Files (x86)/HelloProject/sbin/"
+      - "C:/Program Files (x86)/HelloProject/"
+    searched_directories:
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin/rc.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin/rc.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/bin/rc"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp/rc.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp/rc.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/libnvvp/rc"
+      - "C:/Program Files/Microsoft/jdk-21.0.8.9-hotspot/bin/rc.com"
+      - "C:/Program Files/Microsoft/jdk-21.0.8.9-hotspot/bin/rc.exe"
+      - "C:/Program Files/Microsoft/jdk-21.0.8.9-hotspot/bin/rc"
+      - "C:/Windows/System32/rc.com"
+      - "C:/Windows/System32/rc.exe"
+      - "C:/Windows/System32/rc"
+      - "C:/Windows/rc.com"
+      - "C:/Windows/rc.exe"
+      - "C:/Windows/rc"
+      - "C:/Windows/System32/wbem/rc.com"
+      - "C:/Windows/System32/wbem/rc.exe"
+      - "C:/Windows/System32/wbem/rc"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc"
+      - "C:/Windows/System32/OpenSSH/rc.com"
+      - "C:/Windows/System32/OpenSSH/rc.exe"
+      - "C:/Windows/System32/OpenSSH/rc"
+      - "C:/Program Files/dotnet/rc.com"
+      - "C:/Program Files/dotnet/rc.exe"
+      - "C:/Program Files/dotnet/rc"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/rc.com"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/rc.exe"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/rc"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/rc.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/rc.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/rc"
+      - "C:/Program Files (x86)/Incredibuild/rc.com"
+      - "C:/Program Files (x86)/Incredibuild/rc.exe"
+      - "C:/Program Files (x86)/Incredibuild/rc"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc"
+      - "C:/Program Files/Git/cmd/rc.com"
+      - "C:/Program Files/Git/cmd/rc.exe"
+      - "C:/Program Files/Git/cmd/rc"
+      - "C:/Program Files/TortoiseGit/bin/rc.com"
+      - "C:/Program Files/TortoiseGit/bin/rc.exe"
+      - "C:/Program Files/TortoiseGit/bin/rc"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.2.0/rc.com"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.2.0/rc.exe"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2025.2.0/rc"
+      - "C:/Users/18813/AppData/Local/Microsoft/WindowsApps/rc.com"
+      - "C:/Users/18813/AppData/Local/Microsoft/WindowsApps/rc.exe"
+      - "C:/Users/18813/AppData/Local/Microsoft/WindowsApps/rc"
+      - "C:/Users/18813/.dotnet/tools/rc.com"
+      - "C:/Users/18813/.dotnet/tools/rc.exe"
+      - "C:/Users/18813/.dotnet/tools/rc"
+      - "C:/mingw64/bin/rc.com"
+      - "C:/mingw64/bin/rc.exe"
+      - "C:/mingw64/bin/rc"
+      - "C:/Users/18813/AppData/Local/Programs/Microsoft VS Code/bin/rc.com"
+      - "C:/Users/18813/AppData/Local/Programs/Microsoft VS Code/bin/rc.exe"
+      - "C:/Users/18813/AppData/Local/Programs/Microsoft VS Code/bin/rc"
+      - "D:/anaconda/rc.com"
+      - "D:/anaconda/rc.exe"
+      - "D:/anaconda/rc"
+      - "D:/anaconda/Scripts/rc.com"
+      - "D:/anaconda/Scripts/rc.exe"
+      - "D:/anaconda/Scripts/rc"
+      - "D:/anaconda/Library/bin/rc.com"
+      - "D:/anaconda/Library/bin/rc.exe"
+      - "D:/anaconda/Library/bin/rc"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/extras/CUPTI/lib64/rc.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/extras/CUPTI/lib64/rc.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.9/extras/CUPTI/lib64/rc"
+      - "C:/w64devkit/bin/rc.com"
+      - "C:/w64devkit/bin/rc.exe"
+      - "C:/w64devkit/bin/rc"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/Scripts/rc.com"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/Scripts/rc.exe"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/Scripts/rc"
+      - "C:/Users/18813/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommandc:/Users/18813/.vscode/extensions/ms-python.debugpy-2025.14.1-win32-x64/bundled/scripts/noConfigScripts/rc.com"
+      - "C:/Users/18813/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommandc:/Users/18813/.vscode/extensions/ms-python.debugpy-2025.14.1-win32-x64/bundled/scripts/noConfigScripts/rc.exe"
+      - "C:/Users/18813/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommandc:/Users/18813/.vscode/extensions/ms-python.debugpy-2025.14.1-win32-x64/bundled/scripts/noConfigScripts/rc"
+      - "C:/Program Files/bin/rc.com"
+      - "C:/Program Files/bin/rc.exe"
+      - "C:/Program Files/bin/rc"
+      - "C:/Program Files/sbin/rc.com"
+      - "C:/Program Files/sbin/rc.exe"
+      - "C:/Program Files/sbin/rc"
+      - "C:/Program Files/rc.com"
+      - "C:/Program Files/rc.exe"
+      - "C:/Program Files/rc"
+      - "C:/Program Files (x86)/bin/rc.com"
+      - "C:/Program Files (x86)/bin/rc.exe"
+      - "C:/Program Files (x86)/bin/rc"
+      - "C:/Program Files (x86)/sbin/rc.com"
+      - "C:/Program Files (x86)/sbin/rc.exe"
+      - "C:/Program Files (x86)/sbin/rc"
+      - "C:/Program Files (x86)/rc.com"
+      - "C:/Program Files (x86)/rc.exe"
+      - "C:/Program Files (x86)/rc"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/bin/rc.com"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/bin/rc.exe"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/bin/rc"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/sbin/rc.com"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/sbin/rc.exe"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/sbin/rc"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/rc.com"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/rc.exe"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/rc"
+      - "C:/Program Files (x86)/HelloProject/bin/rc.com"
+      - "C:/Program Files (x86)/HelloProject/bin/rc.exe"
+      - "C:/Program Files (x86)/HelloProject/bin/rc"
+      - "C:/Program Files (x86)/HelloProject/sbin/rc.com"
+      - "C:/Program Files (x86)/HelloProject/sbin/rc.exe"
+      - "C:/Program Files (x86)/HelloProject/sbin/rc"
+      - "C:/Program Files (x86)/HelloProject/rc.com"
+      - "C:/Program Files (x86)/HelloProject/rc.exe"
+      - "C:/Program Files (x86)/HelloProject/rc"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.9\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.9\\libnvvp"
+        - "C:\\Program Files\\Microsoft\\jdk-21.0.8.9-hotspot\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files (x86)\\Incredibuild"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\TortoiseGit\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2025.2.0\\"
+        - "C:\\Users\\18813\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\18813\\.dotnet\\tools"
+        - "C:\\mingw64\\bin"
+        - "C:\\Users\\18813\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "D:\\anaconda"
+        - "D:\\anaconda\\Scripts"
+        - "D:\\anaconda\\Library\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.9\\extras\\CUPTI\\lib64"
+        - "C:\\w64devkit\\bin"
+        - "C:\\Users\\18813\\AppData\\Roaming\\Python\\Python313\\Scripts"
+        - "c:\\Users\\18813\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommandc:\\Users\\18813\\.vscode\\extensions\\ms-python.debugpy-2025.14.1-win32-x64\\bundled\\scripts\\noConfigScripts"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/HelloProject"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data"
+        - "C:/Program Files (x86)/HelloProject"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "D:/jotong/4/demo-main/build/CMakeFiles/CMakeScratch/TryCompile-70iyp9"
+      binary: "D:/jotong/4/demo-main/build/CMakeFiles/CMakeScratch/TryCompile-70iyp9"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/jotong/4/demo-main/build/CMakeFiles/CMakeScratch/TryCompile-70iyp9'
+        
+        Run Build Command(s): "D:/Program Files/Microsoft Visual Studio/2022/Professional/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_e4084.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        閫傜敤浜?.NET Framework MSBuild 鐗堟湰 17.14.14+a129329f1
+        鐢熸垚鍚姩鏃堕棿涓?2025/10/19 14:39:44銆?
+        
+        鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\jotong\\4\\demo-main\\build\\CMakeFiles\\CMakeScratch\\TryCompile-70iyp9\\cmTC_e4084.vcxproj鈥?榛樿鐩爣)銆?
+        PrepareForBuild:
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_e4084.dir\\Debug\\鈥濄€?
+          宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+          姝ｅ湪鍒涘缓鐩綍鈥淒:\\jotong\\4\\demo-main\\build\\CMakeFiles\\CMakeScratch\\TryCompile-70iyp9\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_e4084.dir\\Debug\\cmTC_e4084.tlog\\鈥濄€?
+        InitializeBuildStatus:
+          姝ｅ湪鍒涘缓鈥渃mTC_e4084.dir\\Debug\\cmTC_e4084.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_e4084.dir\\Debug\\cmTC_e4084.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+        ClCompile:
+          D:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_e4084.dir\\Debug\\\\" /Fd"cmTC_e4084.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\18813\\AppData\\Roaming\\Python\\Python313\\site-packages\\cmake\\data\\share\\cmake-4.1\\Modules\\CMakeCCompilerABI.c"
+          鐢ㄤ簬 x64 鐨?Microsoft (R) C/C++ 浼樺寲缂栬瘧鍣?19.44.35213 鐗?
+          鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_e4084.dir\\Debug\\\\" /Fd"cmTC_e4084.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\18813\\AppData\\Roaming\\Python\\Python313\\site-packages\\cmake\\data\\share\\cmake-4.1\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          D:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\jotong\\4\\demo-main\\build\\CMakeFiles\\CMakeScratch\\TryCompile-70iyp9\\Debug\\cmTC_e4084.exe" /INCREMENTAL /ILK:"cmTC_e4084.dir\\Debug\\cmTC_e4084.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/jotong/4/demo-main/build/CMakeFiles/CMakeScratch/TryCompile-70iyp9/Debug/cmTC_e4084.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/jotong/4/demo-main/build/CMakeFiles/CMakeScratch/TryCompile-70iyp9/Debug/cmTC_e4084.lib" /MACHINE:X64  /machine:x64 cmTC_e4084.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_e4084.vcxproj -> D:\\jotong\\4\\demo-main\\build\\CMakeFiles\\CMakeScratch\\TryCompile-70iyp9\\Debug\\cmTC_e4084.exe
+        FinalizeBuildStatus:
+          姝ｅ湪鍒犻櫎鏂囦欢鈥渃mTC_e4084.dir\\Debug\\cmTC_e4084.tlog\\unsuccessfulbuild鈥濄€?
+          姝ｅ湪瀵光€渃mTC_e4084.dir\\Debug\\cmTC_e4084.tlog\\cmTC_e4084.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+        宸插畬鎴愮敓鎴愰」鐩€淒:\\jotong\\4\\demo-main\\build\\CMakeFiles\\CMakeScratch\\TryCompile-70iyp9\\cmTC_e4084.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+        
+        宸叉垚鍔熺敓鎴愩€?
+            0 涓鍛?
+            0 涓敊璇?
+        
+        宸茬敤鏃堕棿 00:00:00.77
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'C': D:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/Internal/CMakeDetermineLinkerId.cmake:36 (message)"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Users/18813/AppData/Roaming/Python/Python313/site-packages/cmake/data/share/cmake-4.1/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the C compiler's linker: "D:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.44.35213.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+...

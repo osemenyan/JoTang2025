@@ -1,0 +1,10 @@
+^D:\JOTONG\4\DEMO-MAIN\BUILD\CMAKEFILES\98AA2D794EB02942C7518552DCD20543\GENERATE.STAMP.RULE
+setlocal
+C:\Users\18813\AppData\Roaming\Python\Python313\site-packages\cmake\data\bin\cmake.exe -SD:/jotong/4/demo-main -BD:/jotong/4/demo-main/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/jotong/4/demo-main/build/HelloProject.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
